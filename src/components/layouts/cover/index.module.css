@@ -1,0 +1,5 @@
+@import '../../variables-reference.module.css';
+
+.cover {
+  @apply flex flex-col min-h-screen;
+}

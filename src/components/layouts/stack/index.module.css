@@ -1,0 +1,5 @@
+@import '../../variables-reference.module.css';
+
+.stack {
+  @apply flex flex-col;
+}
